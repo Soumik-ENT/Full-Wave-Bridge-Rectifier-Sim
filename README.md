@@ -1,5 +1,4 @@
-# Full-Wave-Bridge-Rectifier-Sim
-# Full-Wave Bridge Rectifier & Smoothing Simulation
+# Full-Wave Bridge Rectifier & Simulation
 
 ## Overview
 Simulation of a four-diode bridge rectifier with a smoothing capacitor (`100 µF`), series resistor (`470 Ω`), and LED load, capturing output behavior and ripple on the oscilloscope view.
