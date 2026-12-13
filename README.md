@@ -9,7 +9,7 @@ Simulation of a four-diode bridge rectifier with a smoothing capacitor (`100 µF
 - **Waveform:** Shows AC ripple (~`1.89 V` to `1.96 V` across a `32 ms` window) after rectification and filtering.
 
 ## Screenshot
-![Full-Wave Bridge Rectifier Simulation](1000087359.jpg)
+![Full-Wave Bridge Rectifier Simulation](Screenshot_20261213-153218.jpg)
 
 ## Next Improvements
 - Test how changing the `100 µF` capacitor value changes ripple voltage.
