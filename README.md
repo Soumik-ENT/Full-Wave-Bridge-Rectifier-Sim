@@ -10,6 +10,3 @@ Simulation of a four-diode bridge rectifier with a smoothing capacitor (`100 µF
 ## Screenshot
 ![Full-Wave Bridge Rectifier Simulation](Screenshot_20261213-153218.jpg)
 
-## Next Improvements
-- Test how changing the `100 µF` capacitor value changes ripple voltage.
-- Compare simulated results against lab measurements or KiCad/LTspice schematics when in the RPI lab.
