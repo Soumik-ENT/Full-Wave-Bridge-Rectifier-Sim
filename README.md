@@ -9,4 +9,4 @@ Simulation of a four-diode bridge rectifier with a smoothing capacitor (`100 µF
 
 ## Screenshot
 ![Full-Wave Bridge Rectifier Simulation](Screenshot_20261213-153218.jpg)
-
+LINK : https://www.protosimulator.com/share?circuit-v2=Full_wave_bridge_rectifier_1797488809638
